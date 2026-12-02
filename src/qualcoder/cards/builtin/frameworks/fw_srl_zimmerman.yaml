@@ -1,0 +1,65 @@
+id: fw_srl_zimmerman
+name: 自我調節學習循環模式（Zimmerman SRL）
+discipline: 教育心理學
+core_formula: "前瞻（Forethought） → 表現（Performance） → 自我反思（Self-Reflection） 循環回饋"
+summary: 從社會認知觀點將自我調節學習視為三個相互連結且循環回饋的階段：行動前的任務分析與動機信念、行動中的自我控制與自我觀察、以及行動後的自我判斷與自我反應。
+constructs:
+  - id: forethought_task_analysis
+    name: 前瞻階段：任務分析（Task Analysis）
+    phase: forethought
+    definition: 學習者在實際投入任務之前，拆解任務需求並設定具體目標（goal setting）與選擇相應學習方法之策略規劃（strategic planning）的歷程。
+    indicators:
+      - 提到開工前排定讀書進度、拆解作業步驟或設定具體分數／完成目標
+      - 說明打算先用哪種筆記、預習或解題策略來面對任務
+      - 描述在開始前如何評估任務難度與所需時間
+  - id: forethought_self_motivation
+    name: 前瞻階段：自我動機信念（Self-Motivation Beliefs）
+    phase: forethought
+    definition: 驅動學習者啟動與維持調節行為的信念系統，包含自我效能感（self-efficacy）、結果預期（outcome expectations）、任務內在興趣／價值（task interest/value）與目標導向（goal orientation）。
+    indicators:
+      - 表達「我覺得自己做得到／一定考不好」等自我效能評估
+      - 提及完成後可獲得的結果或對未來的助益（結果預期）
+      - 談論對主題本身的興趣、實用價值，或追求精熟理解與成績表現的目標傾向
+  - id: performance_self_control
+    name: 表現階段：自我控制（Self-Control）
+    phase: performance
+    definition: 在執行任務過程中運用特定策略以維持專注並最佳化表現，包含任務策略、自我指導、心像運用、時間管理、環境建構、尋求協助、興趣激勵與自我後果等子歷程。
+    indicators:
+      - 調整學習環境以減少干擾（例如關掉手機通知、去圖書館）
+      - 實際執行時間分配、筆記整理、自我提醒步驟或向同儕／教師求助
+      - 運用小獎勵或自我激勵來撐過枯燥或困難的學習段落
+  - id: performance_self_observation
+    name: 表現階段：自我觀察（Self-Observation）
+    phase: performance
+    definition: 在學習進行中主動追蹤自身執行過程與成效的歷程，包含即時的後設認知監控（metacognitive monitoring）與具體的自我記錄（self-recording）。
+    indicators:
+      - 邊學邊察覺自己「這邊其實沒看懂」、「剛剛分心了」或「進度落後」
+      - 透過寫學習日誌、打勾清單、計時或錯題本記錄自己的學習過程與結果
+  - id: reflection_self_judgment
+    name: 自我反思階段：自我判斷（Self-Judgment）
+    phase: self_reflection
+    definition: 在完成一段學習任務後，將表現對照標準進行自我評估（self-evaluation），並對成功或失敗的原因做出因果歸因（causal attribution）。
+    indicators:
+      - 對照原本設定的目標、過去表現或他人水準來評斷這次做得好不好
+      - 將成敗歸因於策略是否得當、努力程度、任務難度或個人能力
+  - id: reflection_self_reaction
+    name: 自我反思階段：自我反應（Self-Reaction）
+    phase: self_reflection
+    definition: 由自我判斷引發的情緒與後續調整傾向，包含自我滿足感與正向／負向情感（self-satisfaction/affect），以及決定下次修正策略（適應性推論）或逃避保護自尊（防衛性推論）。
+    indicators:
+      - 表達達成目標後的成就感、滿意，或未達標時的挫折與焦慮
+      - 提出下次要改用不同方法、提早開始或調整時間的適應性計畫（adaptive inferences）
+      - 出現拖延、放棄、降低投入或找藉口以迴避失敗的防衛性反應（defensive inferences）
+relations:
+  - "三階段構成循環回饋：自我反思階段的歸因與情緒反應，會直接影響下一輪任務的前瞻階段（如自我效能與目標設定）"
+  - "前瞻階段的目標設定與策略規劃越具體，表現階段的自我監控越容易有明確參照標準"
+  - "將失敗歸因於可控制因素（如策略或時間安排）較易促成適應性調整；歸因於固定能力則較易引發防衛性反應並拉低後續自我效能"
+pitfalls:
+  - "不要把三個階段當成單向線性流程；同一份訪談或學習任務中，學習者常在單次任務內經歷多輪微循環，編碼時須注意時間先後與回饋方向"
+  - "區分『前瞻階段的策略規劃（還沒做、打算怎麼做）』與『表現階段的自我控制（實際執行策略）』，避免混為一談"
+  - "避免只抓表面的學習行為（如『做筆記』）而忽略背後的動機信念、監控與歸因歷程；可搭配質性內容分析或主題分析保留脈絡"
+references:
+  - "Zimmerman, B. J. (2000). Attaining self-regulation: A social cognitive perspective. In M. Boekaerts, P. R. Pintrich, & M. Zeidner (Eds.), Handbook of self-regulation (pp. 13–39). Academic Press."
+  - "Zimmerman, B. J. (2002). Becoming a self-regulated learner: An overview. Theory Into Practice, 41(2), 64–70."
+  - "Zimmerman, B. J., & Moylan, A. R. (2009). Self-regulation: Where metacognition and motivation intersect. In D. J. Hacker, J. Dunlosky, & A. C. Graesser (Eds.), Handbook of metacognition in education (pp. 299–315). Routledge."
+review_status: draft-needs-expert-review

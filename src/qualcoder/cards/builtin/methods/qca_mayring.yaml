@@ -1,0 +1,68 @@
+id: qca_mayring
+name: 質性內容分析（Mayring）
+lineage: 質性內容分析（Qualitative Content Analysis）
+epistemology: 偏後實證主義／溫和現實主義（強調規則導向、系統化、可檢驗的分析程序）
+logic: 演繹（既有理論類目應用）與歸納（由資料形成類目）皆適用，特別擅長演繹與混合設計
+fits_questions:
+  - 既有理論框架的概念在資料中如何呈現與分布
+  - 資料內容可以歸納出哪些系統化的類別與次類別
+  - 不同來源、群體或時期在特定類目上的異同是什麼
+fits_data:
+  - 訪談
+  - 社群短文本（貼文、留言）
+  - 開放式問卷
+  - 文件、政策文本與新聞報導
+  - 大量需要一致規則處理的文本資料
+not_suitable_for:
+  - 高度開放、以從零建構新中層理論為核心的探索性研究（較適合紮根理論）
+  - 著重微觀會話互動結構、語氣修辭或敘事展演的語言分析
+unit_of_analysis:
+  - 編碼單位（Coding unit：最小可判斷片段）
+  - 脈絡單位（Context unit：判斷時參照的前後文範圍）
+  - 分析單位（Recording/Analysis unit：依序檢視的段落、貼文或輪次）
+stages:
+  - id: define_question_and_units
+    name: 界定研究問題與分析單位
+    description: 明確界定研究問題、理論起點，以及編碼單位、脈絡單位與檢視順序。
+    ai_role: 可協助統計文本長度與結構特徵，分析單位由研究者明訂
+  - id: build_category_system
+    name: 建立類目系統與編碼規則
+    description: 依演繹框架或歸納摘要建立類目表，為每個類目撰寫明確定義、典型錨點例句（anchor example）與區分規則。
+    ai_role: 可將所選框架卡概念帶入為初始類目草案，定義、錨點例句與排除規則須由研究者逐一確認
+  - id: pilot_coding_revision
+    name: 抽樣試編與修訂類目
+    description: 抽出部分資料（常見約 10%–50%）進行試編，檢驗類目定義是否清楚並修訂模糊或遺漏的類目。
+    ai_role: 可依規則顯示命中、漏抓與誤抓候選清單並提出檢查問題，類目修訂由研究者決定
+  - id: main_coding
+    name: 全量系統化編碼
+    description: 以修訂定案後的編碼指引，系統性地對全部文本逐一完成類目歸類。
+    ai_role: 可執行規則初篩與語意候選比對並附原文引句，逐筆確認由研究者把關
+  - id: reliability_check
+    name: 一致性檢核
+    description: 透過隔時自我重編（intra-coder）或雙人獨立編碼（inter-coder）檢驗編碼指引的穩定度與一致性。
+    ai_role: 可協助計算一致性指標並整理分歧段落，最終裁決與規則調整由研究者處理
+  - id: interpretation_reporting
+    name: 結果彙整與詮釋報告
+    description: 彙整各類目出現頻率、交叉分布與典型引文，結合研究問題與理論框架進行質性詮釋。
+    ai_role: 可自動整理頻率表、共現摘要與審計軌跡，分析詮釋與討論由研究者撰寫
+code_levels:
+  - 類目（Category）
+  - 次類目（Subcategory）
+  - 編碼規則與錨點例句（Anchor Example）
+memo_prompts:
+  - 這個類目的定義與排除條件是否明確到另一位編碼者也能做出相同判斷？
+  - 這段文本落在兩個類目的邊界上，需要新增什麼區分規則（coding rule）？
+  - 試編過程中是否出現既有框架無法涵蓋、值得新增歸納類目的現象？
+quality_criteria:
+  - 程序高度透明且規則導向（Rule-guided）
+  - 類目定義、錨點例句與區分規則完整清晰
+  - 編碼者內一致性（Intra-coder agreement）
+  - 編碼者間一致性（Inter-coder agreement）
+pitfalls:
+  - 過度簡化文本，只剩字面關鍵字計數而脫離脈絡意義
+  - 類目定義籠統、缺少排除條件與錨點例句，導致編碼結果飄移
+  - 純演繹套用理論框架卻忽略資料中浮現的重要例外或新類目
+references:
+  - "Mayring, P. (2000). Qualitative content analysis. Forum Qualitative Sozialforschung / Forum: Qualitative Social Research, 1(2), Art. 20."
+  - "Mayring, P. (2014). Qualitative content analysis: Theoretical foundation, basic procedures and software solution. Klagenfurt."
+review_status: draft-needs-expert-review

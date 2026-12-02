@@ -1,0 +1,31 @@
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Local research data & de-identification mappings (NEVER commit)
+data/
+*.mapping*
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Agent run logs
+.agy_*.txt

@@ -1,0 +1,70 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "qualcoder"
+version = "0.1.0"
+description = "理論中立、人主導、可追溯的繁體中文質性文本分析工具（Human-led, theory-neutral qualitative text analysis tool in Traditional Chinese）"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12,<3.13"
+authors = [
+    { name = "qual-coder contributors" },
+]
+keywords = [
+    "qualitative-research",
+    "text-analysis",
+    "codebook",
+    "thematic-analysis",
+    "grounded-theory",
+    "qualitative-content-analysis",
+    "traditional-chinese",
+    "streamlit",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Chinese (Traditional)",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Sociology",
+    "Topic :: Text Processing",
+]
+dependencies = [
+    "streamlit>=1.38.0",
+    "python-docx>=1.1.2",
+    "pypdf>=5.0.0",
+    "pandas>=2.2.0",
+    "pydantic>=2.9.0",
+    "pyyaml>=6.0.0",
+    "openpyxl>=3.1.0",
+    "regex>=2024.0.0",
+    "opencc-python-reimplemented>=0.1.7",
+    "anthropic>=2.16.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/81315003e-stack/mandarin-qual-coder"
+Repository = "https://github.com/81315003e-stack/mandarin-qual-coder"
+Issues = "https://github.com/81315003e-stack/mandarin-qual-coder/issues"
+Documentation = "https://github.com/81315003e-stack/mandarin-qual-coder#readme"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/qualcoder"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

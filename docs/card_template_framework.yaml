@@ -1,0 +1,40 @@
+# 理論框架卡範本（Framework Card Template）
+# 請將檔名命名為 <你的卡片id>.yaml，並放置於 src/qualcoder/cards/builtin/frameworks/
+# 原則：
+# 1. 請只寫「您自己整理的理論概念摘要」與出處，切勿複製受著作權保護之書本或論文原文。
+# 2. indicators（概念判讀說明）僅供研究者閱讀參考，本系統絕不會拿來自動產生比對關鍵詞。
+
+id: fw_example_framework           # 建議以 fw_ 開頭；僅能含英數字、底線 (_) 與連字號 (-)
+name: 理論框架名稱（代表學者）      # 例：科技接受模式（TAM，Davis）
+discipline: 所屬學科領域            # 例：資訊管理／教育科技
+core_formula: "核心關係式（選填，若無可刪除或留空）"
+summary: 一至兩句話說明這個理論框架的核心關懷（選填）。
+
+# 【品質門檻必填】每個概念（construct）都必須有非空白的 id、name 與 definition
+constructs:
+  - id: concept_one
+    name: 核心概念一
+    definition: 以一到兩句白話繁體中文定義此概念，讓其他研究者能據以判斷。
+    indicators:
+      - 概念在質性敘述中可能呈現的判讀線索 1（僅供研究者參考，不作為自動比對詞）
+      - 概念在質性敘述中可能呈現的判讀線索 2
+    phase: 所屬階段（選填，若無階段性可刪除）
+  - id: concept_two
+    name: 核心概念二
+    definition: 核心概念二的清楚定義。
+    indicators:
+      - 判讀線索範例
+
+relations:
+  - "概念一與概念二之間的理論關係說明 1"
+  - "概念之間的轉換或條件關係說明 2"
+
+pitfalls:
+  - "使用此理論框架做質性編碼時常見的誤區（例如：避免過度演繹而忽略資料中浮現的新現象）"
+
+# 【品質門檻必填】至少填寫一筆原始理論出處（APA 格式）
+references:
+  - "Author, A. (Year). Foundational article or book title. Journal/Publisher."
+
+# 新貢獻的卡片一律維持 draft-needs-expert-review，待專家審查後再更新為 reviewed
+review_status: draft-needs-expert-review

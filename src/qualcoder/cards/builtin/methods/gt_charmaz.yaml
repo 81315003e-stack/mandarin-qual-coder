@@ -1,0 +1,57 @@
+id: gt_charmaz
+name: 建構主義紮根理論（Charmaz）
+lineage: 紮根理論
+epistemology: 建構主義（認為資料與理論皆由研究者與參與者在特定社會脈絡中共同建構）
+logic: 歸納（以持續比較與理論抽樣發展概念，既有理論僅作為敏感化概念而非預設驗證假設）
+fits_questions:
+  - 社會或心理過程如何發生與演變
+  - 參與者如何在脈絡中建構行動與意義
+  - 特定歷程背後的核心行動策略與條件為何
+fits_data:
+  - 深度訪談
+  - 長文本
+  - 田野觀察與可反覆補充蒐集的資料
+not_suitable_for:
+  - 缺乏豐富脈絡的社群短文本（逐行編碼不適合短文本，容易流於片段化與過度詮釋）
+  - 以直接演繹檢驗既有理論架構為主的研究設計
+  - 無法進行持續比較或深入追問的一次性簡短填答資料
+unit_of_analysis:
+  - 逐行
+  - 事件（Incident）
+  - 行動片段
+stages:
+  - id: initial
+    name: 初始編碼
+    description: 貼近資料逐行或逐事件閱讀，以動名詞（gerunds）捕捉行動與過程，保持對所有可能理論方向的開放。
+    ai_role: 可建議動名詞形式代碼（引導模式下僅提問），不可合併代碼
+  - id: focused
+    name: 聚焦編碼
+    description: 篩選最具分析力或最常出現的初始代碼，用以檢視與歸納更大範圍的資料並檢驗其解釋力。
+    ai_role: 可建議高頻／關鍵代碼與相關片段對照，最終取捨由人決定
+  - id: theoretical
+    name: 理論編碼
+    description: 透過持續比較與分析備忘錄釐清核心範疇之間的理論關係，整合成貼近資料的中層理論敘事。
+    ai_role: 僅可提問協助檢視範疇間可能的連結或反例，不直接提出理論關係
+code_levels:
+  - 代碼
+  - 聚焦代碼
+  - 範疇
+memo_prompts:
+  - 這段在發生什麼？參與者正在採取什麼行動？
+  - 這是誰的觀點？被隱含或未說出口的前提是什麼？
+  - 與前一個案例或事件比較，出現了哪些相似處、差異或轉折條件？
+  - 我是否不自覺帶入了敏感化概念（sensitizing concepts）或既定假設？
+quality_criteria:
+  - 可信性（Credibility）
+  - 原創性（Originality）
+  - 共鳴性（Resonance）
+  - 有用性（Usefulness）
+pitfalls:
+  - 過早套用既有理論框架而壓抑資料中浮現的新意義
+  - 把描述當分析（停留在事件重述，未透過備忘錄與持續比較提升至概念範疇）
+  - 忽略撰寫分析備忘錄，或將代碼名詞化而失去對行動與過程的關注
+  - 對社群短文本硬套逐行編碼，導致分析碎片化
+references:
+  - "Charmaz, K. (2006). Constructing grounded theory: A practical guide through qualitative analysis. Sage."
+  - "Charmaz, K. (2014). Constructing grounded theory (2nd ed.). Sage."
+review_status: draft-needs-expert-review

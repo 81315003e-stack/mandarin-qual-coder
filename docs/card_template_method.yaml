@@ -1,0 +1,58 @@
+# 質性研究方法論卡範本（Method Card Template）
+# 請將檔名命名為 <你的卡片id>.yaml，並放置於 src/qualcoder/cards/builtin/methods/
+# 原則：請只寫「您自己整理的方法論摘要」與文獻書目，切勿貼上受著作權保護的書籍或論文原文。
+
+id: example_method_card            # 僅能含英數字、底線 (_) 與連字號 (-)，且以英數開頭
+name: 方法論名稱（代表學者）        # 例：詮釋現象學分析（IPA，Smith et al.）
+lineage: 所屬方法論傳統             # 例：現象學研究
+epistemology: 知識論立場            # 例：詮釋現象學與雙重詮釋學
+logic: 推理邏輯                     # 例：歸納為主（強調貼近參與者生活經驗）
+
+fits_questions:
+  - 適合回答的研究問題類型 1
+  - 適合回答的研究問題類型 2
+
+fits_data:
+  - 深度訪談
+  - 個人敘事文本
+
+not_suitable_for:
+  - 不適合此方法的情境或資料類型（用於自動警示新手）
+
+unit_of_analysis:
+  - 語意段落
+  - 個人經驗事件
+
+stages:
+  - id: stage_1_reading
+    name: 第一階段名稱
+    description: 用白話繁體中文說明這個階段研究者要做什麼。
+    ai_role: 明確界定此階段 AI 可以做什麼、不可以做什麼（例如：僅能提問，不可自動命名代碼）。
+  - id: stage_2_coding
+    name: 第二階段名稱
+    description: 說明第二階段分析工作。
+    ai_role: 明確界定 AI 角色邊界，主導權保留給研究者。
+
+code_levels:
+  - 初始標記
+  - 次主題
+  - 核心主題
+
+memo_prompts:
+  - 研究者在閱讀段落時可以自我提問的反思句 1？
+  - 研究者在整理概念時可以自我提問的反思句 2？
+
+quality_criteria:
+  - 此方法論重視的品質判準 1
+  - 此方法論重視的品質判準 2
+
+pitfalls:
+  - 新手最常犯的誤區 1（與避免方式）
+  - 新手最常犯的誤區 2
+
+# 【品質門檻必填】至少填寫一筆學術文獻出處（APA 格式）
+references:
+  - "Author, A. (Year). Title of the foundational methodological work. Publisher."
+
+# 新貢獻的卡片一律維持 draft-needs-expert-review，待領域專家審查後再由維護者更新為 reviewed
+review_status: draft-needs-expert-review

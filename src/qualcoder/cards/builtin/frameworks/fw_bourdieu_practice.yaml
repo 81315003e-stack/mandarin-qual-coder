@@ -1,0 +1,48 @@
+id: fw_bourdieu_practice
+name: 布迪厄實踐理論（Theory of Practice）
+discipline: 社會學
+core_formula: "[(慣習)(資本)] + 場域 = 實踐"
+constructs:
+  - id: habitus
+    name: 慣習
+    definition: 由過往社會位置與經驗內化而成、持久且可轉移的感知、思考與行動傾向；讓人「自然而然」覺得某些事理所當然。
+    indicators:
+      - "「我們家就是這樣」"
+      - "理所當然、本能的選擇"
+      - "對某些選項『想都沒想過』"
+      - "品味與好惡的說法"
+  - id: capital_economic
+    name: 經濟資本
+    definition: 金錢與可直接轉換為金錢的資源。
+  - id: capital_cultural
+    name: 文化資本
+    definition: 內化型（知識、技能、談吐）、物化型（書、器物）、制度型（學歷、證照）。
+  - id: capital_social
+    name: 社會資本
+    definition: 透過人際網絡與群體成員身分可動員的資源。
+  - id: capital_symbolic
+    name: 象徵資本
+    definition: 其他資本被場域承認為正當時呈現的形式：名聲、威望、榮譽。
+  - id: field
+    name: 場域
+    definition: 有自身規則與利害的社會空間（如學術、藝術、教育），行動者在其中依資本多寡占據位置並競爭。
+  - id: doxa
+    name: 信念（doxa）
+    definition: 場域中不被質疑、視為理所當然的共識。
+  - id: symbolic_violence
+    name: 象徵暴力
+    definition: 被支配者以支配者的分類方式看待自己，因而接受不平等、視其為自然。
+relations:
+  - "資本的價值取決於場域：同一種資本在不同場域價值不同"
+  - "資本可以轉換（例：經濟資本 → 教育 → 制度化文化資本）"
+  - "慣習與場域契合時行動自然順手；不契合時出現落差感、格格不入（hysteresis）"
+pitfalls:
+  - "不要把資本當成可勾選的個人屬性；它是相對於某個場域的關係性概念 → 編碼時要一併標出『在哪個場域』"
+  - "慣習很少被直接說出來，多從『理所當然』、『沒想過』、『不適合我』這類說法推論 → 需要詮釋，regex 只能抓線索，主要靠人和語意擴增"
+  - "避免只用它做演繹分類，忽略資料裡浮現的新東西 → 建議搭配主題分析或質性內容分析做混合編碼"
+references:
+  - "Bourdieu, P. (1977). Outline of a theory of practice. Cambridge University Press."
+  - "Bourdieu, P. (1984). Distinction: A social critique of the judgement of taste. Harvard University Press."
+  - "Bourdieu, P. (1986). The forms of capital. In J. G. Richardson (Ed.), Handbook of theory and research for the sociology of education (pp. 241–258). Greenwood."
+  - "Bourdieu, P., & Wacquant, L. (1992). An invitation to reflexive sociology. University of Chicago Press."
+review_status: draft-needs-expert-review

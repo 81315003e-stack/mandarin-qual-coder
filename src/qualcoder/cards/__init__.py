@@ -1,0 +1,51 @@
+"""質性方法論卡與理論框架卡知識庫模組。"""
+
+from qualcoder.cards.loader import (
+    BUILTIN_CARDS_DIR,
+    BUILTIN_FRAMEWORKS_DIR,
+    BUILTIN_METHODS_DIR,
+    CardLoadError,
+    CardRepository,
+    get_framework_card,
+    get_method_card,
+    list_framework_cards,
+    list_method_cards,
+    load_framework_card_file,
+    load_method_card_file,
+)
+from qualcoder.cards.schemas import (
+    DRAFT_REVIEW_STATUS,
+    CardDiffEntry,
+    FrameworkCard,
+    FrameworkConstruct,
+    MethodCard,
+    MethodStage,
+    QualityCheckResult,
+    QualityIssue,
+    compute_card_diff,
+    evaluate_card_quality,
+)
+
+__all__ = [
+    "BUILTIN_CARDS_DIR",
+    "BUILTIN_FRAMEWORKS_DIR",
+    "BUILTIN_METHODS_DIR",
+    "CardDiffEntry",
+    "CardLoadError",
+    "CardRepository",
+    "DRAFT_REVIEW_STATUS",
+    "FrameworkCard",
+    "FrameworkConstruct",
+    "MethodCard",
+    "MethodStage",
+    "QualityCheckResult",
+    "QualityIssue",
+    "compute_card_diff",
+    "evaluate_card_quality",
+    "get_framework_card",
+    "get_method_card",
+    "list_framework_cards",
+    "list_method_cards",
+    "load_framework_card_file",
+    "load_method_card_file",
+]

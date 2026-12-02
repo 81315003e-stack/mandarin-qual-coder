@@ -1,0 +1,73 @@
+id: ta_braun_clarke
+name: 主題分析（Braun & Clarke）
+lineage: 主題分析（反思性主題分析，Reflexive Thematic Analysis）
+epistemology: 具彈性（可採現實主義、脈絡主義或建構主義；反思性取向強調研究者的主動詮釋與立場反思）
+logic: 歸納為主，亦可採演繹或混合取向
+fits_questions:
+  - 參與者的經驗、感受與觀點是什麼
+  - 跨個案資料中有哪些共通或差異的意義模式
+  - 特定社會或教育現象如何被參與者理解與詮釋
+fits_data:
+  - 訪談
+  - 焦點團體
+  - 開放式問卷
+  - 社群貼文與留言
+  - 田野筆記與日記文本
+not_suitable_for:
+  - 需要嚴格量化字頻或統計檢驗假設的設計
+  - 以建構嚴密社會歷程模型或中層形式理論為主要目標的研究（較適合紮根理論）
+  - 以單一客觀編碼者間信度（IRR）作為核心效度標準的實證派設計
+unit_of_analysis:
+  - 語意段落
+  - 說話輪次
+  - 貼文或留言
+  - 跨段落的意義片段
+stages:
+  - id: familiarization
+    name: 熟悉資料
+    description: 反覆閱讀全部文本、記錄初步觀察與反思筆記，建立對整體資料的感官與脈絡理解。
+    ai_role: 可整理資料基本統計與段落索引，由研究者親自通讀並記錄初步觀察
+  - id: initial_coding
+    name: 產生初始代碼
+    description: 系統性檢視資料，針對與研究問題相關的語意或潛在意義標註初始代碼，可採語意層或潛在層編碼。
+    ai_role: 引導模式下僅提問協助反思，不直接命名代碼；專家模式下可輔助比對候選片段，由人決定代碼
+  - id: generating_themes
+    name: 發展候選主題
+    description: 檢視所有代碼間的關聯，將共享核心組織概念的代碼整合成候選主題與次主題。
+    ai_role: 可協助整理代碼共現與分群檢視，但主題的核心意義由研究者主動建構，不可由 AI 自動定名
+  - id: reviewing_themes
+    name: 檢視與修正主題
+    description: 將候選主題回頭對照已編碼引文與整份資料集，確認主題內部一致、彼此區隔且能回應研究問題。
+    ai_role: 可列出各主題涵蓋的引文與尚未涵蓋的段落，協助研究者檢查一致性與遺漏
+  - id: defining_themes
+    name: 定義與命名主題
+    description: 釐清每個主題的核心論點與範圍界線，寫下精準定義並賦予具詮釋力的主題名稱。
+    ai_role: 可協助核對主題定義與實際引文是否吻合，最終命名與界定由研究者負責
+  - id: producing_report
+    name: 撰寫分析報告
+    description: 挑選具說服力的代表性引文，將主題織入分析敘事中並連結研究問題與既有文獻。
+    ai_role: 可依已確認主題彙整代表性引文清單與審計軌跡，分析論述由研究者撰寫與修訂
+code_levels:
+  - 初始代碼
+  - 候選主題
+  - 核心主題與次主題
+memo_prompts:
+  - 這段內容除了表面敘述之外，背後隱含什麼假設或意義？
+  - 我為什麼特別注意到這段話？我的背景與立場如何影響這個解讀？
+  - 這個候選主題是有共同核心概念的「意義模式」，還是只是把同一話題的摘要堆在一起？
+  - 不同主題之間有沒有重疊過高或界線模糊的地方？
+quality_criteria:
+  - 詮釋深度與內在一致性（超越表層摘要）
+  - 主題由充分且多元的資料片段支持
+  - 研究者反思性透明（清楚交代知識論立場與關鍵決定）
+  - 編碼演變與主題建構歷程可追溯
+pitfalls:
+  - 把訪談大綱的題目直接當成主題（主題應是跨資料的意義模式，而非議題分類桶）
+  - 僅做描述性摘要而缺乏分析與詮釋
+  - 混淆反思性主題分析與重視編碼者間信度的編碼簿內容分析
+  - 主題數量過多且彼此缺乏層次或故事主軸
+references:
+  - "Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. Qualitative Research in Psychology, 3(2), 77–101."
+  - "Braun, V., & Clarke, V. (2019). Reflecting on reflexive thematic analysis. Qualitative Research in Sport, Exercise and Health, 11(4), 589–597."
+  - "Braun, V., & Clarke, V. (2022). Thematic analysis: A practical guide. Sage."
+review_status: draft-needs-expert-review
