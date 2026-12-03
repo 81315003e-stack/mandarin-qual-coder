@@ -62,6 +62,7 @@
 2. 下載或解壓縮本專案資料夾到你的電腦。
 3. 直接雙擊資料夾中的 **`start_windows.bat`**。
    - 腳本會自動建立 `.venv`、安裝套件並開啟瀏覽器畫面。
+   - 疑難排解：若雙擊沒反應或視窗一閃即逝，請在資料夾空白處按右鍵「在終端機中開啟」，輸入 `.\start_windows.bat` 後按 Enter 執行（開頭的 `.\` 不能省略），並截圖訊息。
 
 ### 方式二：使用終端機安裝（進階使用者）
 
@@ -182,6 +183,7 @@ It guides researchers through five auditable stages:
 ### One-click Launchers (No Terminal Needed)
 - **macOS**: Install Python 3.12 from [python.org](https://www.python.org/downloads/macos/), then double-click `start_mac.command` (right-click → Open on first run).
 - **Windows**: Install Python 3.12 from [python.org](https://www.python.org/downloads/windows/) (check **"Add python.exe to PATH"**), then double-click `start_windows.bat`.
+  - Troubleshooting: If double-clicking does nothing or the window closes immediately, right-click an empty area in the folder, select **"Open in Terminal"**, type `.\start_windows.bat` (including the leading `.\`) and press Enter, then take a screenshot of the output.
 
 ### Command-line Installation
 ```bash
